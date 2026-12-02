@@ -1,0 +1,21 @@
+/* Polices */
+
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400");
+
+@font-face {
+    font-family: "Raleway";
+    font-weight: 400;
+    src: url("../fonts/raleway.woff2");
+}
+
+@font-face {
+    font-family: "Raleway";
+    font-weight: 700;
+    src: url("../fonts/raleway.woff2");
+}
+
+@font-face {
+    font-family: "Raleway";
+    font-style: italic;
+    src: url("../fonts/raleway-italic.woff2");
+}
